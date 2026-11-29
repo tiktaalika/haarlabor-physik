@@ -2,6 +2,8 @@
 
 Ein interaktives Physik-Lernlabor zur Bestimmung der Haardicke mit einem Laser, einem Haar und einem Schirm.
 
+**Website:** [Haarlabor öffnen und teilen](https://tiktaalika.github.io/haarlabor-physik/)
+
 ## Website
 
 - `index.html`: aktuelle helle Version
